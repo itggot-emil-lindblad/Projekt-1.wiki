@@ -1,3 +1,12 @@
+# YYYY-MM-DD
+
+## Vad har jag gjort idag?
+
+## Vad har du lärt dig/vad var svårt?
+
+## Vad ska jag göra nästa gång?
+
+
 # 2018-01-19
 
 ## Vad har jag gjort idag?
@@ -12,3 +21,16 @@ Det var lite svårt att veta hur jag ska rita upp min layout.
 ## Vad ska jag göra nästa gång?
 * Rita klart grid-layout och börja skriva kod. 
 * Börja med header och main.
+
+# 2018-01-26
+
+## Vad har jag gjort idag?
+* Gjort klart grid-layout
+* Fixat media query
+* Börjat med grid
+
+## Vad har du lärt dig/vad var svårt?
+* Har lärt mig hur man hittar viewport till olika enheter.
+
+## Vad ska jag göra nästa gång?
+* Fortsätta med grid och placera ut element.
