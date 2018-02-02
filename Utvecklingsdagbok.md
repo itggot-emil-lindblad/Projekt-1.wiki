@@ -1,13 +1,15 @@
 # 2018-02-02
 
 ## Vad har jag gjort idag?
-Bråkat med windows update, css, fonter, och att centrera saker
+* Bråkat med windows update, css, fonter, och att centrera saker
 
 ## Vad har du lärt dig/vad var svårt?
-Installera uppdateringar kvällen innan. Lärt mig hur jag lägger in olika varianter av min font.
+* Installera uppdateringar kvällen innan. 
+* Lärt mig hur jag lägger in olika varianter av min font.
 
 ## Vad ska jag göra nästa gång?
-Lägga in en bakgrund på main och börja med hamburgarmenyn.
+* Lägga in en bakgrund på main 
+* Börja med hamburgarmenyn.
 
 # 2018-01-26
 
