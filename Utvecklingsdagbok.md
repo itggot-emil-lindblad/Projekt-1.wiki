@@ -1,11 +1,26 @@
-# YYYY-MM-DD
+# 2018-02-02
 
 ## Vad har jag gjort idag?
+Bråkat med windows update, css, fonter, och att centrera saker
 
 ## Vad har du lärt dig/vad var svårt?
+Installera uppdateringar kvällen innan. Lärt mig hur jag lägger in olika varianter av min font.
 
 ## Vad ska jag göra nästa gång?
+Lägga in en bakgrund på main och börja med hamburgarmenyn.
 
+# 2018-01-26
+
+## Vad har jag gjort idag?
+* Gjort klart grid-layout
+* Fixat media query
+* Börjat med grid
+
+## Vad har du lärt dig/vad var svårt?
+* Har lärt mig hur man hittar viewport till olika enheter.
+
+## Vad ska jag göra nästa gång?
+* Fortsätta med grid och placera ut element.
 
 # 2018-01-19
 
@@ -22,15 +37,11 @@ Det var lite svårt att veta hur jag ska rita upp min layout.
 * Rita klart grid-layout och börja skriva kod. 
 * Börja med header och main.
 
-# 2018-01-26
+# YYYY-MM-DD
 
 ## Vad har jag gjort idag?
-* Gjort klart grid-layout
-* Fixat media query
-* Börjat med grid
 
 ## Vad har du lärt dig/vad var svårt?
-* Har lärt mig hur man hittar viewport till olika enheter.
 
 ## Vad ska jag göra nästa gång?
-* Fortsätta med grid och placera ut element.
+
