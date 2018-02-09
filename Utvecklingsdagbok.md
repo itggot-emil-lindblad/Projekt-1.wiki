@@ -1,3 +1,13 @@
+# 2018-02-09
+
+## Vad har jag gjort idag?
+* Har försökt att börja med hamburgarmenyn, dock utan resultat.
+
+## Vad har du lärt dig/vad var svårt?
+* Svårt att veta exakt vart saker kan ligga osv.
+
+## Vad ska jag göra nästa gång?
+* Fortsätta med hamburgarmenyn.
 # 2018-02-02
 
 ## Vad har jag gjort idag?
