@@ -1,3 +1,15 @@
+# 2018-03-2
+
+## Vad har jag gjort idag?
+Fixat hamburgarmeny
+
+## Vad har du lärt dig/vad var svårt?
+Lärt mig om tranform.
+
+## Vad ska jag göra nästa gång?
+Lägga in övriga element i menyn
+
+
 # 2018-02-09
 
 ## Vad har jag gjort idag?
