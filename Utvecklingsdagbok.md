@@ -1,7 +1,7 @@
 # 2018-03-07
 
 ## Vad har jag gjort **framtills** idag?
-Laggt till olika länkar till undersidor i hamburgar menyn. Endast
+Lagt till olika länkar till undersidor i hamburgar menyn. Endast
 "Blädda resmål" som leder till en annan sida. En hemknapp har lagts till i 
 hamburgarmenyn som kan nås från alla sidor.
 
@@ -11,13 +11,13 @@ Flera undersidor som saknas, knappar på startsidan funkar inte.
 # 2018-03-2
 
 ## Vad har jag gjort idag?
-Fixat hamburgarmeny
+* Fixat hamburgarmeny
 
 ## Vad har du lärt dig/vad var svårt?
-Lärt mig om tranform.
+* Lärt mig om tranform.
 
 ## Vad ska jag göra nästa gång?
-Lägga in övriga element i menyn
+* Lägga in övriga element i menyn
 
 
 # 2018-02-09
