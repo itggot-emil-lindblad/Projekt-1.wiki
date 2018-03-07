@@ -1,3 +1,13 @@
+# 2018-03-07
+
+## Vad har jag gjort **framtills** idag?
+Laggt till olika länkar till undersidor i hamburgar menyn. Endast
+"Blädda resmål" som leder till en annan sida. En hemknapp har lagts till i 
+hamburgarmenyn som kan nås från alla sidor.
+
+## Vad är inte klart/behöver göras?
+Flera undersidor som saknas, knappar på startsidan funkar inte.
+
 # 2018-03-2
 
 ## Vad har jag gjort idag?
