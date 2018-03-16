@@ -1,3 +1,15 @@
+# 2018-03-16
+
+## Vad har jag gjort idag?
+* Fixat photoshop filer och stasis
+
+## Vad har du lärt dig/vad var svårt?
+Att det underlättar att ha sin hemsida uppbyggd på ett ordentligt sätt, vilket jag hade. Detta gjorde att stasis var
+väldigt lätt att implementera.
+
+## Vad ska jag göra nästa gång?
+Blev klar med det jag skulle göra.
+
 # 2018-03-07
 
 ## Vad har jag gjort **framtills** idag?
