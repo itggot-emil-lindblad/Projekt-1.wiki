@@ -8,7 +8,7 @@ Att det underlättar att ha sin hemsida uppbyggd på ett ordentligt sätt, vilke
 väldigt lätt att implementera.
 
 ## Vad ska jag göra nästa gång?
-Blev klar med det jag skulle göra.
+Fortsätta med projektet,
 
 # 2018-03-07
 
