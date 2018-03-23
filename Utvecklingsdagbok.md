@@ -1,24 +1,35 @@
+# 2018-03-23
+
+## Vad har jag gjort idag?
+* Fixat så att hemsidan även nu funkar på desktop.
+
+## Vad har du lärt dig/vad var svårt?
+* Att onödiga elemnt och css gillar att bråka med mig.
+
+## Vad ska jag göra nästa gång?
+* Göra en film som beskriver hemisdans funktioner.
+
 # 2018-03-16
 
 ## Vad har jag gjort idag?
 * Fixat photoshop filer och stasis
 
 ## Vad har du lärt dig/vad var svårt?
-Att det underlättar att ha sin hemsida uppbyggd på ett ordentligt sätt, vilket jag hade. Detta gjorde att stasis var
+* Att det underlättar att ha sin hemsida uppbyggd på ett ordentligt sätt, vilket jag hade. Detta gjorde att stasis var
 väldigt lätt att implementera.
 
 ## Vad ska jag göra nästa gång?
-Fortsätta med projektet,
+* Fortsätta med projektet,
 
 # 2018-03-07
 
 ## Vad har jag gjort **framtills** idag?
-Lagt till olika länkar till undersidor i hamburgar menyn. Endast
+* Lagt till olika länkar till undersidor i hamburgar menyn. Endast
 "Blädda resmål" som leder till en annan sida. En hemknapp har lagts till i 
 hamburgarmenyn som kan nås från alla sidor.
 
 ## Vad är inte klart/behöver göras?
-Flera undersidor som saknas, knappar på startsidan funkar inte.
+* Flera undersidor som saknas, knappar på startsidan funkar inte.
 
 # 2018-03-2
 
